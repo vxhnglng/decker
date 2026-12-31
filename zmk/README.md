@@ -27,7 +27,7 @@ Fn1 (hold Tab, or the right thumb key):
 Fn2:
 
 ```
- Boot  ▽     ⇧⌘3   ⇧⌘4   ⇧⌘5      |   ▽        ▽       ▽      ▽      ▽
+ Boot  ▽     ⇧⌘3   ⇧⌘4   ⇧⌘5      |   ▽        ▽       ▽      ▽      F12
  Bri-  Bri+  ⌃↓    ⌃↑    Prev     |   Play     Next    Mute   Vol-   Vol+
  BT1   BT2   BT3   ▽     ▽        |   USB/BT   ▽       ▽      BTclr  Studio
  ▽     ▽     ▽     ▽     ▽        |   ▽        ▽       ▽      ▽      ▽
